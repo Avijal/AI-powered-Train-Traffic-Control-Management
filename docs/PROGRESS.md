@@ -238,6 +238,4 @@ Candidates for you to delete (I did not delete anything): `docs/screenshots` is 
 - Optional: stateful optimizer, auto-apply switch for the live demo (would make the demo story fully automatic)
 - Optional: server-side per-train history so a page reload keeps the recorded path
 
-## Decisions
-- Name is RailMentes everywhere. No TanStack Query (Zustand + small typed fetch client).
-- Roles: A = Shubham (sim + backend), B = Avijal (ML + optimizer), C = Ritik (frontend + DevOps).
+
