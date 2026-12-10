@@ -13,7 +13,7 @@ control, first-come-first-served, a priority rule and the optimizer) are compare
 > was calibrated against a real railway, and no result should be read as real-world performance. Everything was
 > validated in simulation only. See [docs/LIMITATIONS.md](docs/LIMITATIONS.md).
 
-Final-year B.Tech project by Shubham Sengar (23csu408), Avijal Lakera (23csu412) and Ritik Yadav (23csu422).
+Final-year B.Tech project by  Avijal Lakhera (23csu412) 
 
 ![Dashboard with a CP-SAT recommendation](docs/screenshots/slice2-1920x1080-04-demo-recommendation.png)
 
