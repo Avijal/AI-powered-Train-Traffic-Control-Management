@@ -1,7 +1,7 @@
 /**
  * The guided demo: one fixed scenario and the captions that go with it.
  *
- * Seed 222, January, medium disruptions, CP-SAT. Chosen by scanning seeds 201-232 (see docs/PROGRESS.md):
+ * Seed 222, January, medium disruptions, CP-SAT. Chosen by scanning seeds 201-232:
  * fog from simulated minute 32, a single-line meeting flagged around minute 171, a recommendation around
  * minute 306, and a day where CP-SAT lowers average delay by about 24% against no control. It is the best of 32 seeds, so it
  * shows the mechanism clearly; it is NOT a typical day (the 20-seed benchmark says 2-5% over the priority rule).
