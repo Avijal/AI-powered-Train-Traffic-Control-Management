@@ -163,6 +163,9 @@ simulator's parameters from them, retrain, and test on a later period and a diff
 simulator does not model (rolling stock, crew, platforms, weather over days). We would also test the optimizer in a replay of real days before any
 live use, with the controller in the loop.
 
+**30.What did you personally implement in RailMentes?**
+I developed the machine learning and optimization pipeline, including feature engineering, LightGBM delay prediction, SHAP explainability, conflict detection, CP-SAT optimization and comparative performance benchmarking.
+
 
 
 ## Short answers to hostile follow-ups
