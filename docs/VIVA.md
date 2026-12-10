@@ -163,12 +163,7 @@ simulator's parameters from them, retrain, and test on a later period and a diff
 simulator does not model (rolling stock, crew, platforms, weather over days). We would also test the optimizer in a replay of real days before any
 live use, with the controller in the loop.
 
-**30. What did each team member build, and what would you do next?**
-Project roles: Shubham Sengar built the simulation and backend (network, engine, disruptions, API, runner); Avijal Lakera built the ML and optimizer parts
-(features, delay model, detector, strategies, CP-SAT, benchmark); Ritik Yadav built the frontend and delivery (dashboard, charts, offline mode, start scripts).
-*(These are the roles planned at the start in docs/PROGRESS.md; adjust the sentence to what each of you actually did before the viva, and be ready to explain
-every file you list.)* Next steps: a stateful optimizer that remembers its holds, rerouting, platform capacity and train length in the simulator, prediction
-intervals, and real data.
+
 
 ## Short answers to hostile follow-ups
 
