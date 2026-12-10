@@ -234,7 +234,7 @@ frontend/src/    React app: api, store, components (map, timedistance, compare, 
 scripts/         generate_data, train_model, run_benchmark, compare_strategies, validate_detector, run_sim, dev_setup, run_backend
 data/            generated data (git-ignored) and a committed sample
 models/          trained model (git-ignored)
-docs/            ARCHITECTURE, API, DATA, RESULTS, DEMO, VIVA, LIMITATIONS, PROGRESS, results/, screenshots/
+docs/ ARCHITECTURE, API, DATA, RESULTS, DEMO, LIMITATIONS, PROGRESS, results/, screenshots/
 ```
 
 ## Limitations
@@ -253,4 +253,4 @@ demonstration, not a signalling system.
 - Auto-apply switch for demonstrations; server-side history so a page reload keeps the recorded paths.
 - Uncertainty in predictions (prediction intervals) so the optimizer can plan for the worst case.
 
-Progress log: [docs/PROGRESS.md](docs/PROGRESS.md). Demo script: [docs/DEMO.md](docs/DEMO.md). Viva preparation: [docs/VIVA.md](docs/VIVA.md).
+Progress log: [docs/PROGRESS.md](docs/PROGRESS.md). Demo script: [docs/DEMO.md](docs/DEMO.md).
