@@ -13,6 +13,8 @@
 ![LightGBM](https://img.shields.io/badge/LightGBM-ML-258B54?style=for-the-badge)
 ![OR-Tools](https://img.shields.io/badge/OR--Tools-CP--SAT-6750A4?style=for-the-badge)
 
+[![RailMentes CI](https://github.com/Avijal/AI-powered-Train-Traffic-Control-Management/actions/workflows/ci.yml/badge.svg)](https://github.com/Avijal/AI-powered-Train-Traffic-Control-Management/actions/workflows/ci.yml)
+
 [Dashboard](#dashboard) · [System design](#system-design) · [Performance](#performance) · [Installation](#installation) · [Documentation](#documentation)
 
 </div>
